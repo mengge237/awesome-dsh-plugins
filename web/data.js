@@ -1,12 +1,12 @@
 // 由 scripts/gen-web-data.mjs 自动生成，请勿手改。
 window.__DSH_DATA__ = {
-  "generatedAt": "2026-12-15T09:05:02.882Z",
+  "generatedAt": "2026-12-15T17:41:59.122Z",
   "source": "scripts/gen-web-data.mjs",
   "stats": {
-    "plugins": 443,
+    "plugins": 442,
     "categories": 14,
     "withInstall": 327,
-    "withStars": 394
+    "withStars": 393
   },
   "categories": [
     {
@@ -461,16 +461,6 @@ window.__DSH_DATA__ = {
       "description": "会话收藏夹：文件夹、备注、继续会话及分支关系管理。",
       "stars": 2,
       "install": "dsh plugin --profile web add @weibaohui/dsh-favorites",
-      "category": "tools"
-    },
-    {
-      "name": "dsh-model-priority",
-      "url": "https://github.com/mengge237/dsh-model-priority",
-      "owner": "mengge237",
-      "repo": "dsh-model-priority",
-      "description": "调整模型列表的显示优先级和顺序。",
-      "stars": 1,
-      "install": "dsh plugin --profile web add github:mengge237/dsh-model-priority",
       "category": "tools"
     },
     {
@@ -1360,7 +1350,7 @@ window.__DSH_DATA__ = {
       "repo": "dsh-composer-ease",
       "description": "输入框括号引号配对、选中环绕和词语/文件补全。",
       "stars": 1,
-      "install": null,
+      "install": "dsh plugin --profile web add dsh-composer-ease",
       "category": "ui-themes"
     },
     {

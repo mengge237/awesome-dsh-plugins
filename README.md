@@ -2,9 +2,9 @@
 
 # 🐋 Awesome DeepSeek Harness Plugins
 
-**A curated directory of 443+ [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) plugins across 14 categories — with ⭐ repository stars and documented install commands where available. Bilingual (EN + 中文), machine-readable data, auto-sync CI.**
+**A curated directory of 442+ [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) plugins across 14 categories — with ⭐ repository stars and documented install commands where available. Bilingual (EN + 中文), machine-readable data, auto-sync CI.**
 
-![plugins](https://img.shields.io/badge/plugins-443-blue) ![categories](https://img.shields.io/badge/categories-14-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
+![plugins](https://img.shields.io/badge/plugins-442-blue) ![categories](https://img.shields.io/badge/categories-14-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
 **English** · [中文版](README.zh.md)
 
@@ -66,7 +66,7 @@ Top community plugins by GitHub stars:
 
 | Metric | Value |
 |---|---|
-| Plugins listed | **443** entries (443 unique) |
+| Plugins listed | **442** entries (442 unique) |
 | Categories | **14** top-level |
 | Ecosystem reference | `dsh-plugin` topic ~3300+ repos · compat radar 286+ |
 
@@ -76,7 +76,7 @@ Top community plugins by GitHub stars:
 
 | # | Category | Plugins | Description |
 |---|---|---|---|
-| 1 | [🛠️ Tools](plugins/tools.md) | 40 | deterministic tools, git, test runners, safe delete |
+| 1 | [🛠️ Tools](plugins/tools.md) | 39 | deterministic tools, git, test runners, safe delete |
 | 2 | [🧩 Skills](plugins/skills.md) | 22 | engineering discipline, skill migration, book-to-skill |
 | 3 | [🔌 MCP](plugins/mcp.md) | 11 | MCP server management, webfetch, vision MCP |
 | 4 | [🎨 UI / Skins / Themes](plugins/ui-themes.md) | 67 | skins, themes, generative UI, input enhancements |
@@ -100,7 +100,7 @@ Expand any category to browse all plugins inline — no need to leave this page.
 <!-- categories:start -->
 
 <details>
-<summary>🛠️ Tools · 40</summary>
+<summary>🛠️ Tools · 39</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -138,7 +138,6 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [dsh-file-share](https://github.com/weibaohui/dsh-file-share) | 1 | Session workspace file manager: adds a \"Files\" tab to the conversation area to browse the current session workspace directory tree and manage it in place (upload, download, mkdir, rename, delete, search), with files mentionable into the composer for the agent to process. | `dsh plugin add @weibaohui/dsh-file-share` |
 | [dsh-dashboard](https://github.com/weibaohui/dsh-dashboard) | 3 | Usage dashboard: offline-scans session logs to chart daily/weekly/monthly tokens, estimated costs, model/tool/skill/command leaderboards, output speed, working hours and quality metrics; gridstack+ECharts cards are drag-and-drop composable, with custom formulas and AI arrangement (prompt round-trip import). | `dsh plugin add @weibaohui/dsh-dashboard` |
 | [dsh-favorites](https://github.com/weibaohui/dsh-favorites) | 2 | Session bookmarks with folders, notes, session resumption and fork relationships. | `dsh plugin --profile web add @weibaohui/dsh-favorites` |
-| [dsh-model-priority](https://github.com/mengge237/dsh-model-priority) | 1 | Adjust model list priority and ordering. | `dsh plugin --profile web add github:mengge237/dsh-model-priority` |
 | [dsh-atlas](https://github.com/jameswatt139240-crypto/dsh-ATLAS) |  | Composer mentions for file ranges, skills, plugins and repositories with token estimates. | `dsh plugin --profile web add github:jameswatt139240-crypto/dsh-ATLAS` |
 | [artifact-space](https://github.com/majestyjun/artifact-space) |  | Centralized browsing and management of agent artifacts. | `dsh plugin add @xxjxx/artifact-space` |
 | [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) |  | Automatic CBM refresh tool. |  |
@@ -251,7 +250,7 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [dsh-tool-indent](https://github.com/Asheep233/dsh-tool-indent) | 1 | Indent tool calls and customize summary dimming and line spacing. | `dsh plugin --profile web add github:Asheep233/dsh-tool-indent` |
 | [dsh-aide](https://github.com/PrismScopes/dsh-aide) | 2 | Integrated AI and IDE workbench for DSH. | `dsh plugin --profile web add dsh-aide` |
 | [dsh-boot-sequence-NICE](https://github.com/gxz19940730-blip/dsh-boot-sequence-NICE) | 1 | Configurable DSH boot sequence using user-provided video and images. | `dsh plugin --profile desktop add github:gxz19940730-blip/dsh-boot-sequence-NICE` |
-| [dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) | 1 | Composer auto-pairing, wrap-selection, and word/file completion. |  |
+| [dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) | 1 | Composer auto-pairing, wrap-selection, and word/file completion. | `dsh plugin --profile web add dsh-composer-ease` |
 | [dsh-sidebar-tidy](https://github.com/weibaohui/dsh-sidebar-tidy) | 1 | Sidebar organization and decluttering. | `dsh plugin --profile web add @weibaohui/dsh-sidebar-tidy` |
 | [dsh-usage-chart](https://github.com/Max-Samson/dsh-usage-chart) | 9 | Charts for model usage and consumption. | `dsh plugin --profile web add dsh-usage-chart` |
 | [dsh-sidebar-density](https://github.com/LUgABeEEE/dsh-sidebar-density) | 1 | Adjust DSH sidebar density and layout. |  |

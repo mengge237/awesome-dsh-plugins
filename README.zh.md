@@ -2,9 +2,9 @@
 
 # 🐋 Awesome DeepSeek Harness Plugins
 
-**DeepSeek Harness（`dsh`）插件精选目录：14 类 443 个插件，每条附 ⭐ star 与 `dsh plugin add` 安装命令。双语（英文主 + 中文）、机器可读数据、自动同步 CI。**
+**DeepSeek Harness（`dsh`）插件精选目录：14 类 442 个插件，每条附 ⭐ star 与 `dsh plugin add` 安装命令。双语（英文主 + 中文）、机器可读数据、自动同步 CI。**
 
-![plugins](https://img.shields.io/badge/plugins-443-blue) ![categories](https://img.shields.io/badge/categories-14-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
+![plugins](https://img.shields.io/badge/plugins-442-blue) ![categories](https://img.shields.io/badge/categories-14-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
 **中文** · [English](README.md)
 
@@ -66,7 +66,7 @@
 
 | 指标 | 数值 |
 |---|---|
-| 收录插件条目 | **443** 条（去重后 443 个插件） |
+| 收录插件条目 | **442** 条（去重后 442 个插件） |
 | 分类 | **14** 个一级分类 |
 | 生态规模参考 | topic `dsh-plugin` 约 3300+ 仓库 · 兼容雷达追踪 286+ |
 
@@ -76,7 +76,7 @@
 
 | # | 分类 | 插件数 | 说明 |
 |---|---|---|---|
-| 1 | [🛠️ 工具类 Tools](plugins/tools.md) | 40 | 确定性工具集、git、测试、安全删除等 |
+| 1 | [🛠️ 工具类 Tools](plugins/tools.md) | 39 | 确定性工具集、git、测试、安全删除等 |
 | 2 | [🧩 技能类 Skills](plugins/skills.md) | 22 | 工程纪律、技能迁移、书转技能等 |
 | 3 | [🔌 MCP 接入](plugins/mcp.md) | 11 | MCP 服务器管理、webfetch、视觉 MCP 等 |
 | 4 | [🎨 Web UI / 皮肤 / 主题](plugins/ui-themes.md) | 67 | 皮肤、主题、生成式 UI、输入增强等 |
@@ -100,7 +100,7 @@
 <!-- categories:start -->
 
 <details>
-<summary>🛠️ 工具类 Tools · 40</summary>
+<summary>🛠️ 工具类 Tools · 39</summary>
 
 | 插件 | ⭐ | 描述 | 安装命令 |
 |---|---|---|---|
@@ -138,7 +138,6 @@
 | [dsh-file-share](https://github.com/weibaohui/dsh-file-share) | 1 | 会话工作区文件管理：在对话区加「文件」tab，浏览当前会话工作区的目录树并就地管理（上传/下载/新建文件夹/改名/删除/搜索），文件可 @ 进对话框给 agent 处理 | `dsh plugin add @weibaohui/dsh-file-share` |
 | [dsh-dashboard](https://github.com/weibaohui/dsh-dashboard) | 3 | 使用量仪表盘：离线扫描会话日志，统计每日/每周/每月 token、估算费用、模型/工具/技能/命令榜、输出速度、工作时段与质量指标；gridstack+ECharts 卡片可拖拽编排，支持自定义公式与 AI 编排（提示词往返导入） | `dsh plugin add @weibaohui/dsh-dashboard` |
 | [dsh-favorites](https://github.com/weibaohui/dsh-favorites) | 2 | 会话收藏夹：文件夹、备注、继续会话及分支关系管理。 | `dsh plugin --profile web add @weibaohui/dsh-favorites` |
-| [dsh-model-priority](https://github.com/mengge237/dsh-model-priority) | 1 | 调整模型列表的显示优先级和顺序。 | `dsh plugin --profile web add github:mengge237/dsh-model-priority` |
 | [dsh-atlas](https://github.com/jameswatt139240-crypto/dsh-ATLAS) |  | 输入框 @ 引用文件行范围、技能、插件和仓库，预估引用 Token。 | `dsh plugin --profile web add github:jameswatt139240-crypto/dsh-ATLAS` |
 | [artifact-space](https://github.com/majestyjun/artifact-space) |  | Agent 产物的集中查看与管理。 | `dsh plugin add @xxjxx/artifact-space` |
 | [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) |  | CBM 自动刷新工具。 |  |
@@ -251,7 +250,7 @@
 | [dsh-tool-indent](https://github.com/Asheep233/dsh-tool-indent) | 1 | 工具调用统一缩进，可调摘要灰度与行间距。 | `dsh plugin --profile web add github:Asheep233/dsh-tool-indent` |
 | [dsh-aide](https://github.com/PrismScopes/dsh-aide) | 2 | AI 与 IDE 集成工作台。 | `dsh plugin --profile web add dsh-aide` |
 | [dsh-boot-sequence-NICE](https://github.com/gxz19940730-blip/dsh-boot-sequence-NICE) | 1 | 可配置 DSH 启动画面，播放自定义视频及图片序列。 | `dsh plugin --profile desktop add github:gxz19940730-blip/dsh-boot-sequence-NICE` |
-| [dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) | 1 | 输入框括号引号配对、选中环绕和词语/文件补全。 |  |
+| [dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) | 1 | 输入框括号引号配对、选中环绕和词语/文件补全。 | `dsh plugin --profile web add dsh-composer-ease` |
 | [dsh-sidebar-tidy](https://github.com/weibaohui/dsh-sidebar-tidy) | 1 | 侧栏收纳和整理。 | `dsh plugin --profile web add @weibaohui/dsh-sidebar-tidy` |
 | [dsh-usage-chart](https://github.com/Max-Samson/dsh-usage-chart) | 9 | 模型使用量与消耗统计图表。 | `dsh plugin --profile web add dsh-usage-chart` |
 | [dsh-sidebar-density](https://github.com/LUgABeEEE/dsh-sidebar-density) | 1 | 调整 DSH 侧栏列表密度和布局。 |  |

@@ -1,6 +1,6 @@
 # 插件总索引
 
-> 全部插件单文件扁平清单（按分类分组），方便在仓库里 `Ctrl+F` 全局搜索。共 **443** 条。
+> 全部插件单文件扁平清单（按分类分组），方便在仓库里 `Ctrl+F` 全局搜索。共 **442** 条。
 >
 > 返回：[README](README.md) · [中文](README.zh.md)
 
@@ -42,7 +42,6 @@
 | [dsh-file-share](https://github.com/weibaohui/dsh-file-share) | 会话工作区文件管理：在对话区加「文件」tab，浏览当前会话工作区的目录树并就地管理（上传/下载/新建文件夹/改名/删除/搜索），文件可 @ 进对话框给 agent 处理 | 1 | `dsh plugin add @weibaohui/dsh-file-share` |
 | [dsh-dashboard](https://github.com/weibaohui/dsh-dashboard) | 使用量仪表盘：离线扫描会话日志，统计每日/每周/每月 token、估算费用、模型/工具/技能/命令榜、输出速度、工作时段与质量指标；gridstack+ECharts 卡片可拖拽编排，支持自定义公式与 AI 编排（提示词往返导入） | 3 | `dsh plugin add @weibaohui/dsh-dashboard` |
 | [dsh-favorites](https://github.com/weibaohui/dsh-favorites) | 会话收藏夹：文件夹、备注、继续会话及分支关系管理。 | 2 | `dsh plugin --profile web add @weibaohui/dsh-favorites` |
-| [dsh-model-priority](https://github.com/mengge237/dsh-model-priority) | 调整模型列表的显示优先级和顺序。 | 1 | `dsh plugin --profile web add github:mengge237/dsh-model-priority` |
 | [dsh-atlas](https://github.com/jameswatt139240-crypto/dsh-ATLAS) | 输入框 @ 引用文件行范围、技能、插件和仓库，预估引用 Token。 |  | `dsh plugin --profile web add github:jameswatt139240-crypto/dsh-ATLAS` |
 | [artifact-space](https://github.com/majestyjun/artifact-space) | Agent 产物的集中查看与管理。 |  | `dsh plugin add @xxjxx/artifact-space` |
 | [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) | CBM 自动刷新工具。 |  |  |
@@ -152,7 +151,7 @@
 | [dsh-tool-indent](https://github.com/Asheep233/dsh-tool-indent) | 工具调用统一缩进，可调摘要灰度与行间距。 | 1 | `dsh plugin --profile web add github:Asheep233/dsh-tool-indent` |
 | [dsh-aide](https://github.com/PrismScopes/dsh-aide) | AI 与 IDE 集成工作台。 | 2 | `dsh plugin --profile web add dsh-aide` |
 | [dsh-boot-sequence-NICE](https://github.com/gxz19940730-blip/dsh-boot-sequence-NICE) | 可配置 DSH 启动画面，播放自定义视频及图片序列。 | 1 | `dsh plugin --profile desktop add github:gxz19940730-blip/dsh-boot-sequence-NICE` |
-| [dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) | 输入框括号引号配对、选中环绕和词语/文件补全。 | 1 |  |
+| [dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) | 输入框括号引号配对、选中环绕和词语/文件补全。 | 1 | `dsh plugin --profile web add dsh-composer-ease` |
 | [dsh-sidebar-tidy](https://github.com/weibaohui/dsh-sidebar-tidy) | 侧栏收纳和整理。 | 1 | `dsh plugin --profile web add @weibaohui/dsh-sidebar-tidy` |
 | [dsh-usage-chart](https://github.com/Max-Samson/dsh-usage-chart) | 模型使用量与消耗统计图表。 | 9 | `dsh plugin --profile web add dsh-usage-chart` |
 | [dsh-sidebar-density](https://github.com/LUgABeEEE/dsh-sidebar-density) | 调整 DSH 侧栏列表密度和布局。 | 1 |  |
