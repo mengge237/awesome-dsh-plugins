@@ -1,6 +1,6 @@
 // 由 scripts/gen-web-data.mjs 自动生成，请勿手改。
 window.__DSH_DATA__ = {
-  "generatedAt": "2026-12-20T02:43:09.383Z",
+  "generatedAt": "2026-12-20T08:50:56.223Z",
   "source": "scripts/gen-web-data.mjs",
   "stats": {
     "plugins": 442,
@@ -649,7 +649,7 @@ window.__DSH_DATA__ = {
       "owner": "dhicoc",
       "repo": "dsh-reverse-skill",
       "description": "逆向工程、授权渗透测试与安全研究技能路由包（85 个 SKILL.md，仅限授权测试）",
-      "stars": 637,
+      "stars": 639,
       "install": "dsh plugin add github:dhicoc/dsh-reverse-skill",
       "category": "skills"
     },
@@ -729,7 +729,7 @@ window.__DSH_DATA__ = {
       "owner": "tw93",
       "repo": "Mole",
       "description": "Mole 官方 DSH 磁盘清理技能，支持占用分析、清理预览及健康状态（星数为整个 Mole 仓库）。 涉及磁盘清理，仅在确认预览后执行。",
-      "stars": 78492,
+      "stars": 78519,
       "install": null,
       "category": "skills"
     },
@@ -969,7 +969,7 @@ window.__DSH_DATA__ = {
       "owner": "omdsh-dev",
       "repo": "DSH-better-sidebar",
       "description": "侧边栏完整工作台：文件渲染编辑/终端/Git/子代理，支持三方注册 Tab",
-      "stars": 5529,
+      "stars": 5533,
       "install": "dsh plugin add dsh-better-sidebar",
       "category": "ui-themes"
     },
@@ -1169,7 +1169,7 @@ window.__DSH_DATA__ = {
       "owner": "zhu1090093659",
       "repo": "dsh-web-ui",
       "description": "DSH Web UI 插件与皮肤集合：任务看板、Git 图谱、右侧面板、移动端远程、皮肤中心",
-      "stars": 10864,
+      "stars": 10865,
       "install": "dsh plugin add dsh-web-ui",
       "category": "ui-themes"
     },
@@ -1219,7 +1219,7 @@ window.__DSH_DATA__ = {
       "owner": "Nagi-ovo",
       "repo": "dsh-visualize",
       "description": "对话内生成式 UI：模型把交互式 HTML 卡片直接画进会话流，带流式预览",
-      "stars": 360,
+      "stars": 359,
       "install": "dsh plugin add @dsh-external/dsh-visualize",
       "category": "ui-themes"
     },
@@ -1479,7 +1479,7 @@ window.__DSH_DATA__ = {
       "owner": "zuoyunlai",
       "repo": "dsh-zhuoer-theme",
       "description": "主题配色预设与自定义编辑器，支持 AI 生成配色。",
-      "stars": 43,
+      "stars": 44,
       "install": null,
       "category": "ui-themes"
     },
@@ -1519,7 +1519,7 @@ window.__DSH_DATA__ = {
       "owner": "ccch1mneyyy",
       "repo": "dsh-TUI",
       "description": "Claude Code 风格全屏交互终端：像素鲸鱼顶栏、流式思考展开、双击 Esc 回滚、上下文/TPS 仪表",
-      "stars": 9232,
+      "stars": 9239,
       "install": "dsh plugin add dsh-cc-tui",
       "category": "desktop-tui-mobile"
     },
@@ -1629,7 +1629,7 @@ window.__DSH_DATA__ = {
       "owner": "dataelement",
       "repo": "dsh-desktop",
       "description": "跨平台桌面应用",
-      "stars": 20789,
+      "stars": 20871,
       "install": null,
       "category": "desktop-tui-mobile"
     },
@@ -1649,7 +1649,7 @@ window.__DSH_DATA__ = {
       "owner": "anywhere-labs",
       "repo": "deepseek-harness-desktop",
       "description": "现代化 DeepSeek Harness 桌面端体验",
-      "stars": 37984,
+      "stars": 37991,
       "install": null,
       "category": "desktop-tui-mobile"
     },
@@ -1749,7 +1749,7 @@ window.__DSH_DATA__ = {
       "owner": "GamePlayer-1001",
       "repo": "DSH-Mobile-Agent-Remote",
       "description": "手机端远程连接 DSH Agent。 远程任务与审批，部署前核查鉴权。",
-      "stars": 2,
+      "stars": 3,
       "install": null,
       "category": "desktop-tui-mobile"
     },
@@ -1759,7 +1759,7 @@ window.__DSH_DATA__ = {
       "owner": "NanmiCoder",
       "repo": "dsh-agent-teams",
       "description": "AgentTeams 多智能体团队协作",
-      "stars": 3391,
+      "stars": 3395,
       "install": "dsh plugin add dsh-agent-teams",
       "category": "agent-orchestration"
     },
@@ -1979,7 +1979,7 @@ window.__DSH_DATA__ = {
       "owner": "csyangwen",
       "repo": "dsh-memory-evolve",
       "description": "跨会话长期记忆 + 后台自我进化（五轨记忆/git 分支感知/技能进化）",
-      "stars": 1010,
+      "stars": 1009,
       "install": null,
       "category": "context-memory"
     },
@@ -2019,7 +2019,7 @@ window.__DSH_DATA__ = {
       "owner": "omdsh-dev",
       "repo": "dsh-mnemon",
       "description": "Mnemon 本地三层记忆（Runtime Memory/可检索文档/受监督 Memory Spaces）",
-      "stars": 1289,
+      "stars": 1291,
       "install": "dsh plugin add dsh-mnemon",
       "category": "context-memory"
     },
@@ -2119,7 +2119,7 @@ window.__DSH_DATA__ = {
       "owner": "bowenliang123",
       "repo": "dsh-context",
       "description": "上下文洞察面板：展示模型上下文窗口的构成与演化",
-      "stars": 5668,
+      "stars": 5675,
       "install": "dsh plugin add dsh-context",
       "category": "context-memory"
     },
@@ -2169,7 +2169,7 @@ window.__DSH_DATA__ = {
       "owner": "Moeblack",
       "repo": "dsh-message-edit",
       "description": "基于分支的消息编辑、reroll、重试与版本时间线",
-      "stars": 57,
+      "stars": 58,
       "install": "dsh plugin add dsh-message-edit",
       "category": "context-memory"
     },
@@ -2319,7 +2319,7 @@ window.__DSH_DATA__ = {
       "owner": "Lequait",
       "repo": "dsh-context-rescue",
       "description": "上下文超窗后的急救和无额外模型折叠。",
-      "stars": 1,
+      "stars": 2,
       "install": null,
       "category": "context-memory"
     },
@@ -2449,7 +2449,7 @@ window.__DSH_DATA__ = {
       "owner": "liustack",
       "repo": "modlens",
       "description": "DSH 首个视觉插件：粘贴图片返回结构化 JSON 证据（OCR/布局/语义）",
-      "stars": 5205,
+      "stars": 5208,
       "install": "dsh plugin add @liustack/modlens",
       "category": "multimodal"
     },
@@ -2489,7 +2489,7 @@ window.__DSH_DATA__ = {
       "owner": "TiankunDai",
       "repo": "dsh-vision-LMstudio",
       "description": "通过 LM Studio 调用本地视觉模型",
-      "stars": 1,
+      "stars": null,
       "install": null,
       "category": "multimodal"
     },
@@ -2609,7 +2609,7 @@ window.__DSH_DATA__ = {
       "owner": "ysr666",
       "repo": "dsh-vision-router",
       "description": "纯文本模型的视觉路由：免费视觉链 + 像素级视觉工具（问答/定位/裁剪/OCR）",
-      "stars": 1330,
+      "stars": 1331,
       "install": "dsh plugin add dsh-vision-router",
       "category": "multimodal"
     },
@@ -3069,7 +3069,7 @@ window.__DSH_DATA__ = {
       "owner": "xmanrui",
       "repo": "dsh-im",
       "description": "一个设置入口统一接入飞书/微信/钉钉/企业微信/QQ/Slack/Telegram/Discord/WhatsApp 机器人，支持扫码、Manifest 或凭据绑定 · `npx -y github:xmanrui/dsh-im install`",
-      "stars": 4147,
+      "stars": 4150,
       "install": null,
       "category": "notifications-channels"
     },
@@ -3269,7 +3269,7 @@ window.__DSH_DATA__ = {
       "owner": "Fisfzy",
       "repo": "ego-browser",
       "description": "把 ego-lite（给 AI Agent 的 Chromium）接入 DSH，13 个结构化 ego_* 工具",
-      "stars": 647,
+      "stars": 649,
       "install": null,
       "category": "browser-search"
     },
@@ -3439,7 +3439,7 @@ window.__DSH_DATA__ = {
       "owner": "meka-im",
       "repo": "google-trends-for-agent",
       "description": "Agent 使用 Google Trends 趋势查询。",
-      "stars": 701,
+      "stars": 703,
       "install": "dsh plugin --profile web add google-trends-for-agent",
       "category": "browser-search"
     },
@@ -3769,7 +3769,7 @@ window.__DSH_DATA__ = {
       "owner": "dsh-market",
       "repo": "dsh-market",
       "description": "DSH 可视化插件市场：浏览/搜索/一键安装",
-      "stars": 15108,
+      "stars": 15130,
       "install": "dsh plugin add github:dsh-market/dsh-market",
       "category": "infrastructure-dev"
     },
@@ -3789,7 +3789,7 @@ window.__DSH_DATA__ = {
       "owner": "xiajiajun516",
       "repo": "dsh-config-manager",
       "description": "DSH 配置备份 / 恢复 / 导出 / 导入 / 迁移与同步：dry-run 预览、冲突逐项决策、失败自动回滚、跨机路径重映射、可选加密凭据载荷",
-      "stars": 453,
+      "stars": 454,
       "install": "dsh plugin add dsh-config-manager",
       "category": "infrastructure-dev"
     },
@@ -3999,7 +3999,7 @@ window.__DSH_DATA__ = {
       "owner": "gabrielbav",
       "repo": "dsh-workspace",
       "description": "DSH 插件合集：会话删除、MCP 连接器、插件扫描、代码沙箱及 AWS MCP。 各子包安装及安全边界不同，按独立文档核查。",
-      "stars": null,
+      "stars": 1,
       "install": null,
       "category": "infrastructure-dev"
     },
@@ -4099,7 +4099,7 @@ window.__DSH_DATA__ = {
       "owner": "vlln",
       "repo": "whale-girl",
       "description": "桌面宠物鲸鱼娘（QQ 宠物形态，可拖拽/投喂/玩耍）",
-      "stars": 423,
+      "stars": 424,
       "install": "dsh plugin add whale-girl",
       "category": "fun-other"
     },
@@ -4249,7 +4249,7 @@ window.__DSH_DATA__ = {
       "owner": "THU-MAIC",
       "repo": "dsh-openmaic",
       "description": "OpenMAIC 教学：课堂、幻灯片、交互组件、苏格拉底式教学",
-      "stars": 163,
+      "stars": 165,
       "install": "dsh plugin add @openmaic/dsh-openmaic",
       "category": "fun-other"
     },
@@ -4449,7 +4449,7 @@ window.__DSH_DATA__ = {
       "owner": "deepseek-ai",
       "repo": "deepseek-harness",
       "description": "官方核心仓库：「一切皆插件」，Cordis 驱动",
-      "stars": 297638,
+      "stars": 297743,
       "install": null,
       "category": "official-meta"
     },
@@ -4459,7 +4459,7 @@ window.__DSH_DATA__ = {
       "owner": "deepseek-ai",
       "repo": "awesome-deepseek-agent",
       "description": "官方 Agent 精选列表",
-      "stars": 6547,
+      "stars": 6550,
       "install": null,
       "category": "official-meta"
     },
@@ -4469,7 +4469,7 @@ window.__DSH_DATA__ = {
       "owner": "awesome-dsh-plugin",
       "repo": "awesome-dsh-plugin",
       "description": "社区精选列表（105 插件 + 站点 + 徽章）",
-      "stars": 26904,
+      "stars": 26919,
       "install": null,
       "category": "official-meta"
     },
@@ -4489,7 +4489,7 @@ window.__DSH_DATA__ = {
       "owner": "0xsline",
       "repo": "awesome-deepseek-harness",
       "description": "DSH 生态精选：插件/工具/基础设施",
-      "stars": 1447,
+      "stars": 1448,
       "install": null,
       "category": "official-meta"
     },
@@ -4499,7 +4499,7 @@ window.__DSH_DATA__ = {
       "owner": "AdamPlatin123",
       "repo": "awesome-dsh-plugins",
       "description": "目录 + **每日兼容性雷达**（四维检查 + 运行实测）",
-      "stars": 1510,
+      "stars": 1509,
       "install": null,
       "category": "official-meta"
     },
